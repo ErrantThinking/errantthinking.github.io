@@ -1,5 +1,5 @@
 +++
-title = "What We Thinking?"
+title = "What're We Thinking?"
 date = 2026-02-03
 weight = 3
 path = "what-we-thinking"
