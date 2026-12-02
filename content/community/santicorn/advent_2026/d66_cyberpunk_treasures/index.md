@@ -2,6 +2,7 @@
 title = "Cyberpunk Treasures, d66"
 date = 2026-12-01
 path = "cyberpunk-treasures"
+description = "d66 largely useless cyberpunk treasures, from least valuable to most valuable"
 
 [taxonomies]
 tags = ["Tabletop Roleplaying Games", "Secret Santicorn", "OSR"]
