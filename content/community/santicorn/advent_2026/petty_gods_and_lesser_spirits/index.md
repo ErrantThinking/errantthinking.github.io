@@ -1,6 +1,6 @@
 +++
 title = "Petty Gods and Lesser Spirits"
-date = 2026-12-04
+date = 2026-12-03
 path = "petty-gods-and-lesser-spirits"
 description = "1d10 Petty Gods & Lesser Spirits"
 
