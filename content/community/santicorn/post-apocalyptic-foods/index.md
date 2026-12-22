@@ -68,7 +68,7 @@ This jam will tend to be a prize won after demonstrating your prowess or is a fa
 Other times, it can be used for recreation.
 
 
-### 2. The Multi Armed Bandit's Sucker Punch
+### 2. The Multi-armed Bandit's Sucker Punch
 
 **Supernatural Effect**:
 Drink this special punch and be in for one hell of an experience where 1d4 additional arms sprout from your body for 10 minutes.
@@ -78,7 +78,7 @@ After the duration of the drink's effect wears off, the arms [autotomize](https:
 
 **Cultural Significance**:
 This
-[Multi-armed bandit](wikipedia.org/wiki/Multi-armed_bandit)
+[Multi-armed bandit](https://wikipedia.org/wiki/Multi-armed_bandit)
 punch is often a favorite of gambler's looking to get the upper hand in their game of chance.
 The sucker punch is it never really works out in their favor!
 
@@ -114,7 +114,7 @@ This makes the Forever Cake a luxurious staple of post-apocalyptic weddings.
 **Supernatural Effect**: Besides being caloric-ly dense and sometimes a good meal, the Forever Cake can sometimes carry supernatural effects as a result of the apocalptic event.
 Sometimes its just your everyday radiation, where to bear it is to demonstrate how tough you are, but not necessarily your smartness!
 Sometimes, it bears temporary supernatural powers to the one who consumes it given exposure of the supplies to superhuman inducing chemicals.
-For that, feel free to re-use Blackout Jam or the Multi Armed Bandit Punch above.
+For that, feel free to re-use Blackout Jam or the Multi-armed Bandit Punch above.
 
 
 ### 4. Lead Belly Muffins & Enriched Yellowcake
