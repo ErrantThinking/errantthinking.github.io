@@ -1,6 +1,6 @@
 +++
 title = "Post-Apocalyptic Foods with Supernatural Effects"
-date = 2026-12-21
+date = 2026-12-22
 path = "post-apocalyptic_foods"
 description = "1d6 of post-apocalyptic foods with supernatural effects."
 
