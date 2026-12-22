@@ -5,7 +5,7 @@ path = "post-apocalyptic_foods"
 description = "1d6 of post-apocalyptic foods with supernatural effects."
 
 [extra]
-image = "vault_boy_gambler_dice-focus.webp"
+image = "vault_boy_gambler_dice-focus.jpg"
 
 [taxonomies]
 tags = ["Tabletop Roleplaying Games", "Secret Santicorn", "OSR"]
